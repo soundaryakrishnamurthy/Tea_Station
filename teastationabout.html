@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body{
+            background-image: url(./Media/main-bcg.jpeg);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.5); 
+            z-index: 1;
+        }
+        #menu{
+            position: relative;
+            font-size: 50px;
+            color:rgb(103, 142, 62);
+            font-weight: bold;
+            margin-top: 25px;
+            margin-left: 45px;
+            z-index: 2;
+        }
+        #content{
+            position: relative;
+            position: absolute;
+            z-index: 2;
+            font-family:'Pacifico' ;
+            color:rgb(103, 142, 62);
+            font-size: 38px;
+            font-weight: 700;
+            top: 125px;
+            left: 430px;
+            display: inline;
+        }
+        #content1{
+            position: relative;
+            position: absolute;
+            z-index: 2;
+            font-family:'Montserrat', sans-serif;
+            color:white;
+            font-size: 55px;
+            font-weight: 700;
+            top: 165px;
+            left: 495px;
+            display: inline;
+            letter-spacing: 3px;
+        }
+        #content2{
+            position: relative;
+            position: absolute;
+            z-index: 2;
+            font-family:'Montserrat', sans-serif;
+            color:white;
+            font-size: 55px;
+            top: 225px;
+            left: 445px;
+            display: inline;
+            letter-spacing: 3px;
+        }
+        #button{
+            position: relative;
+            position: absolute;
+            z-index: 2;
+            height: 55px;
+            width: 150px;
+            background-color: rgb(103, 142, 62);
+            border: none;
+            color: white;
+            font-weight: bold;
+            font-size: 18px;
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 3px;
+            top: 400px;
+            left: 585px;
+        }
+        #button::before{
+            position: relative;
+            position: absolute;
+            content: '';
+            z-index: 2;
+            top: -6px;
+            left: -6px;
+            right: -6px;
+            bottom: -6px;
+            border: 2px solid;
+            border-color: rgb(103, 142, 62);
+        }
+        #button:hover{
+            background-color: rgb(179, 211, 144);
+            color: rgb(103, 142, 62);
+        }
+        #mid1{
+            position: absolute;
+            width: 1350px;
+            height: 480px;
+            background-color: white;
+            top: 640px;
+            left: 0px;
+        }
+        #about{
+            position: absolute;
+            top: 90px;
+            left: 110px;
+            border: 7px;
+            border-style: solid;
+            border-color: rgb(103, 142, 62);
+        }
+        #content15{
+            position: relative;
+            position: absolute;
+            z-index: 2;
+            font-family:'Pacifico' ;
+            color:rgb(103, 142, 62);
+            font-size: 30px;
+            font-weight: 700;
+            top: 50px;
+            left: 715px;
+            display: inline;
+        }
+        #content16{
+            position: relative;
+            position: absolute;
+            z-index: 2;
+            font-family:sans-serif ;
+            letter-spacing: 3px;
+            color:rgb(0, 0, 31);
+            font-size: 45px;
+            font-weight: 700;
+            top: 110px;
+            left: 715px;
+            display: inline;
+        }
+        #content17{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 230px;
+            left: 725px;
+            color: rgb(105, 105, 105);
+        }
+        #content18{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 300px;
+            left: 725px;
+            color: rgb(105, 105, 105);
+        }
+        #button1{
+            position: absolute;
+            height: 35px;
+            width: 150px;
+            background-color: rgb(103, 142, 62);
+            border: none;
+            color: white;
+            font-weight: bold;
+            font-size: 13px;
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 3px;
+            top: 390px;
+            left: 725px;
+        }
+        #button1:hover{
+            background-color: rgb(179, 211, 144);
+            color: rgb(103, 142, 62);
+        }
+        #bottom{
+            position: absolute;
+            height: 200px;
+            width: 1350px;
+            background-color: rgb(41, 41, 41);
+            top: 1120px;
+            left: 0px;
+        }
+        .ssicon{
+            font-size: 25px;
+            letter-spacing: 10px;
+            color: white;
+            display: inline;
+        }
+        #facebookicon{
+            position: absolute;
+            top: 80px;
+            left: 580px;
+        }
+        #twittericon{
+            position: absolute;
+            top: 82px;
+            left: 635px;
+        }
+        #instaicon{
+            position: absolute;
+            top: 80px;
+            left: 685px;
+        }
+        #last{
+            position: absolute;
+            color: white;
+            font-family: sans-serif;
+            letter-spacing: 3px;
+            top: 110px;
+            left: 450px;
+        }
+        #last1{
+            position: absolute;
+            color: rgb(103, 142, 62);
+            font-family: sans-serif;
+            letter-spacing: 3px;
+            top: 110px;
+            left: 520px;
+        }
+        #last2{
+            position: absolute;
+            color: white;
+            font-family: sans-serif;
+            letter-spacing: 3px;
+            top: 110px;
+            left: 665px;
+        }
+    </style>
+</head>
+<body>
+    <div id="top">
+        <div class="overlay"></div>
+        <a href="teastation1.html"><i class="fa-solid fa-bars" id="menu"></i></a>
+        <p id="content">Over One Hundred Flavors of</p>
+        <p id="content1">SPECIALLY <br></p><p id="content2">CRAFTED TEA</p>
+        <button id="button">EXPLORE</button>
+    </div>
+    <div id="mid1">
+        <div id="left">
+            <img src="./Media/about-bcg.jpeg" alt="" id="about" height="330px" width="500px">
+        </div>
+        <div id="right">
+            <p id="content15">About Our</p>
+            <p id="content16">Tea Station</p>
+            <p id="content17">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi <br>repellendus reprehenderit iure, vero nobis dolore!</p>
+            <p id="content18">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi <br>repellendus reprehenderit iure, vero nobis dolore!</p>
+            <button id="button1">LEARN MORE</button>
+        </div>
+    </div>
+    <div id="bottom">
+        <i class="fa-brands fa-facebook ssicon" id="facebookicon"></i>
+        <i class="fa-brands fa-twitter ssicon" id="twittericon"></i>
+        <i class="fa-brands fa-instagram ssicon" id="instaicon"></i>
+        <p id="last">©2025</p><P id="last1">TEA STATION</P><P id="last2"> ALL RIGHTS RESERVED</p>
+    </div>
+</body>
+</html>

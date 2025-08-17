@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body{
+            background-image: url(./HTML/Media/main-bcg.jpeg);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.5); 
+            z-index: 1;
+        }
+        #menu{
+            position: relative;
+            font-size: 50px;
+            color:rgb(103, 142, 62);
+            font-weight: bold;
+            margin-top: 25px;
+            margin-left: 45px;
+            z-index: 2;
+        }
+        #content{
+            position: relative;
+            position: absolute;
+            z-index: 2;
+            font-family:'Pacifico' ;
+            color:rgb(103, 142, 62);
+            font-size: 38px;
+            font-weight: 700;
+            top: 125px;
+            left: 430px;
+            display: inline;
+        }
+        #content1{
+            position: relative;
+            position: absolute;
+            z-index: 2;
+            font-family:'Montserrat', sans-serif;
+            color:white;
+            font-size: 55px;
+            font-weight: 700;
+            top: 165px;
+            left: 495px;
+            display: inline;
+            letter-spacing: 3px;
+        }
+        #content2{
+            position: relative;
+            position: absolute;
+            z-index: 2;
+            font-family:'Montserrat', sans-serif;
+            color:white;
+            font-size: 55px;
+            top: 225px;
+            left: 445px;
+            display: inline;
+            letter-spacing: 3px;
+        }
+        #button{
+            position: relative;
+            position: absolute;
+            z-index: 2;
+            height: 55px;
+            width: 150px;
+            background-color: rgb(103, 142, 62);
+            border: none;
+            color: white;
+            font-weight: bold;
+            font-size: 18px;
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 3px;
+            top: 400px;
+            left: 585px;
+        }
+        #button::before{
+            position: relative;
+            position: absolute;
+            content: '';
+            z-index: 2;
+            top: -6px;
+            left: -6px;
+            right: -6px;
+            bottom: -6px;
+            border: 2px solid;
+            border-color: rgb(103, 142, 62);
+        }
+        #button:hover{
+            background-color: rgb(179, 211, 144);
+            color: rgb(103, 142, 62);
+        }
+        #mid{
+            position: absolute;
+            height: 250px;
+            width: 1350px;
+            background-color: rgb(243, 243, 243);
+            border-top-width: 6px;
+            border-top-style: solid;
+            border-top-color: rgb(103, 142, 62);
+            top: 636px;
+            left: 0px;
+        }
+        #cup{
+            position: absolute;
+            color: rgb(103, 142, 62);
+            font-size: 40px;
+            left: 143px;
+            top: 40px;
+        }
+        #content3{
+            position: absolute;
+            font-size: 15px;
+            font-family: sans-serif;
+            letter-spacing: 3px;
+            font-weight: bold;
+            top: 80px;
+            left: 115px;
+        }
+        #content4{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 105px;
+            left: 40px;
+            color: rgb(105, 105, 105);
+        }
+        #content5{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 125px;
+            left: 55px;
+            color: rgb(105, 105, 105);
+        }
+        #cup1{
+            position: absolute;
+            color: rgb(103, 142, 62);
+            font-size: 40px;
+            left: 490px;
+            top: 40px;
+        }
+        #content6{
+            position: absolute;
+            font-size: 15px;
+            font-family: sans-serif;
+            letter-spacing: 3px;
+            font-weight: bold;
+            top: 80px;
+            left: 465px;
+        }
+        #content7{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 105px;
+            left: 380px;
+            color: rgb(105, 105, 105);
+        }
+        #content8{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 125px;
+            left: 395px;
+            color: rgb(105, 105, 105);
+        }
+        #cup2{
+            position: absolute;
+            color: rgb(103, 142, 62);
+            font-size: 40px;
+            left: 828px;
+            top: 40px;
+        }
+        #content9{
+            position: absolute;
+            font-size: 15px;
+            font-family: sans-serif;
+            letter-spacing: 3px;
+            font-weight: bold;
+            top: 80px;
+            left: 815px;
+        }
+        #content10{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 105px;
+            left: 720px;
+            color: rgb(105, 105, 105);
+        }
+        #content11{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 125px;
+            left: 735px;
+            color: rgb(105, 105, 105);
+        }
+        #cup3{
+            position: absolute;
+            color: rgb(103, 142, 62);
+            font-size: 40px;
+            left: 1166px;
+            top: 40px;
+        }
+        #content12{
+            position: absolute;
+            font-size: 15px;
+            font-family: sans-serif;
+            letter-spacing: 3px;
+            font-weight: bold;
+            top: 80px;
+            left: 1125px;
+        }
+        #content13{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 105px;
+            left: 1060px;
+            color: rgb(105, 105, 105);
+        }
+        #content14{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 125px;
+            left: 1075px;
+            color: rgb(105, 105, 105);
+        }
+        #about{
+            position: absolute;
+            top: 990px;
+            left: 110px;
+            border: 7px;
+            border-style: solid;
+            border-color: rgb(103, 142, 62);
+        }
+        #content15{
+            position: relative;
+            position: absolute;
+            z-index: 2;
+            font-family:'Pacifico' ;
+            color:rgb(103, 142, 62);
+            font-size: 30px;
+            font-weight: 700;
+            top: 950px;
+            left: 715px;
+            display: inline;
+        }
+        #content16{
+            position: relative;
+            position: absolute;
+            z-index: 2;
+            font-family:sans-serif ;
+            letter-spacing: 3px;
+            color:rgb(0, 0, 31);
+            font-size: 45px;
+            font-weight: 700;
+            top: 990px;
+            left: 715px;
+            display: inline;
+        }
+        #content17{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 1110px;
+            left: 725px;
+            color: rgb(105, 105, 105);
+        }
+        #content18{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 1180px;
+            left: 725px;
+            color: rgb(105, 105, 105);
+        }
+        #button1{
+            position: absolute;
+            height: 35px;
+            width: 150px;
+            background-color: rgb(103, 142, 62);
+            border: none;
+            color: white;
+            font-weight: bold;
+            font-size: 13px;
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 3px;
+            top: 1270px;
+            left: 725px;
+        }
+        #button1:hover{
+            background-color: rgb(179, 211, 144);
+            color: rgb(103, 142, 62);
+        }
+        #mid2{
+            position: absolute;
+            height: 480px;
+            width: 1350px;
+            background-color: rgb(243, 243, 243);
+            top: 1440px;
+            left: 0px;
+        }
+        #content19{
+            position: relative;
+            position: absolute;
+            z-index: 2;
+            font-family:'Pacifico' ;
+            color:rgb(103, 142, 62);
+            font-size: 35px;
+            font-weight: 700;
+            top: 40px;
+            left: 110px;
+            display: inline;
+        }
+        #content20{
+            position: relative;
+            position: absolute;
+            z-index: 2;
+            font-family:sans-serif ;
+            letter-spacing: 3px;
+            color:rgb(0, 0, 31);
+            font-size: 45px;
+            font-weight: 700;
+            top: 100px;
+            left: 106px;
+            display: inline;
+        }
+        #content21{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 220px;
+            left: 110px;
+            color: rgb(105, 105, 105);
+        }
+        #button2{
+            position: absolute;
+            height: 35px;
+            width: 150px;
+            background-color: rgb(103, 142, 62);
+            border: none;
+            color: white;
+            font-weight: bold;
+            font-size: 13px;
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 3px;
+            top: 340px;
+            left: 110px;
+        }
+        #button2:hover{
+            background-color: rgb(179, 211, 144);
+            color: rgb(103, 142, 62);
+        }
+        #pro1{
+            position: absolute;
+            top: 120px;
+            left: 470px;
+            border-radius: 10px;
+        }
+        #content22{
+            position: absolute;
+            font-family:sans-serif ;
+            letter-spacing: 3px;
+            color:rgb(0, 0, 31);
+            font-size: 12px;
+            font-weight: bold;
+            top: 360px;
+            left: 470px;
+        }
+        #content23{
+            position: absolute;
+            font-family:sans-serif ;
+            letter-spacing: 3px;
+            color:rgb(103, 142, 62);
+            font-size: 12px;
+            font-weight: bold;
+            top: 385px;
+            left: 470px;
+        }
+        #pro2{
+            position: absolute;
+            top: 120px;
+            left: 730px;
+            border-radius: 10px;
+        }
+        #content24{
+            position: absolute;
+            font-family:sans-serif ;
+            letter-spacing: 3px;
+            color:rgb(0, 0, 31);
+            font-size: 12px;
+            font-weight: bold;
+            top: 360px;
+            left: 730px;
+        }
+        #content25{
+            position: absolute;
+            font-family:sans-serif ;
+            letter-spacing: 3px;
+            color:rgb(103, 142, 62);
+            font-size: 12px;
+            font-weight: bold;
+            top: 385px;
+            left: 730px;
+        }
+        #pro3{
+            position: absolute;
+            top: 120px;
+            left: 990px;
+            border-radius: 10px;
+        }
+        #content26{
+            position: absolute;
+            font-family:sans-serif ;
+            letter-spacing: 3px;
+            color:rgb(0, 0, 31);
+            font-size: 12px;
+            font-weight: bold;
+            top: 360px;
+            left: 990px;
+        }
+        #content27{
+            position: absolute;
+            font-family:sans-serif ;
+            letter-spacing: 3px;
+            color:rgb(103, 142, 62);
+            font-size: 12px;
+            font-weight: bold;
+            top: 385px;
+            left: 990px;
+        }
+        #mid3{
+            position: absolute;
+            height: 750px;
+            width: 1350px;
+            background-color: white;
+            top: 1920px;
+            left: 0px;
+        }
+        #content28{
+            position: absolute;
+            font-family:'Pacifico' ;
+            color:rgb(103, 142, 62);
+            font-size: 35px;
+            font-weight: 700;
+            top: 5px;
+            left: 600px;
+            display: inline;
+        }
+        #content29{
+            position: absolute;
+            font-family:sans-serif ;
+            letter-spacing: 3px;
+            color:rgb(0, 0, 31);
+            font-size: 45px;
+            font-weight: 700;
+            top: 60px;
+            left: 520px;
+            display: inline;
+        }
+        #one2{
+            position: absolute;
+            height: 490px;
+            width: 360px;
+            background-color: rgb(243, 243, 243);
+            top: 210px;
+            left: 110px;
+            border-radius: 8px;
+        }
+        #prod1{
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+            border: 5px;
+            border-style: solid;
+            border-color: rgb(243, 243, 243);
+        }
+        #round1{
+            position: absolute;
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            background-color: rgb(192, 230, 151);
+            border: solid;
+            border-color: rgb(243, 243, 243);
+            top: 210px;
+            left: 150px;
+        }
+        #icon{
+            position: absolute;
+            font-size: 25px;
+            color: rgb(103, 142, 62);
+            top: 9px;
+            left: 7px;
+        }
+        #content30{
+            position: absolute;
+            font-family:sans-serif ;
+            letter-spacing: 3px;
+            color:rgb(0, 0, 31);
+            font-size: 12px;
+            font-weight: bold;
+            top: 260px;
+            left: 115px;
+        }
+        #content31{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 290px;
+            left: 50px;
+            color: rgb(105, 105, 105);
+        }
+        #content32{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 310px;
+            left: 35px;
+            color: rgb(105, 105, 105);
+        }
+        #content33{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 330px;
+            left: 90px;
+            color: rgb(105, 105, 105);
+        }
+        #button3{
+            position: absolute;
+            height: 35px;
+            width: 130px;
+            background-color: rgb(103, 142, 62);
+            border: none;
+            border-radius: 9px;
+            color: white;
+            font-weight: bold;
+            font-size: 13px;
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 3px;
+            top: 390px;
+            left: 110px;
+        }
+        #button3:hover{
+            background-color: rgb(179, 211, 144);
+            color: rgb(103, 142, 62);
+        }
+        #two2{
+            position: absolute;
+            height: 490px;
+            width: 360px;
+            background-color: rgb(243, 243, 243);
+            top: 210px;
+            left: 520px;
+            border-radius: 8px;
+        }
+        #prod2{
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+            border: 5px;
+            border-style: solid;
+            border-color: rgb(243, 243, 243);
+        }
+        #round2{
+            position: absolute;
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            background-color: rgb(192, 230, 151);
+            border: solid;
+            border-color: rgb(243, 243, 243);
+            top: 210px;
+            left: 150px;
+        }
+        #icon1{
+            position: absolute;
+            font-size: 25px;
+            color: rgb(103, 142, 62);
+            top: 9px;
+            left: 9px;
+        }
+        #content34{
+            position: absolute;
+            font-family:sans-serif ;
+            letter-spacing: 3px;
+            color:rgb(0, 0, 31);
+            font-size: 12px;
+            font-weight: bold;
+            top: 260px;
+            left: 115px;
+        }
+        #content35{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 290px;
+            left: 50px;
+            color: rgb(105, 105, 105);
+        }
+        #content36{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 310px;
+            left: 35px;
+            color: rgb(105, 105, 105);
+        }
+        #content37{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 330px;
+            left: 90px;
+            color: rgb(105, 105, 105);
+        }
+        #button4{
+            position: absolute;
+            height: 35px;
+            width: 130px;
+            background-color: rgb(103, 142, 62);
+            border: none;
+            border-radius: 9px;
+            color: white;
+            font-weight: bold;
+            font-size: 13px;
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 3px;
+            top: 390px;
+            left: 110px;
+        }
+        #button4:hover{
+            background-color: rgb(179, 211, 144);
+            color: rgb(103, 142, 62);
+        }
+        #three2{
+            position: absolute;
+            height: 490px;
+            width: 360px;
+            background-color: rgb(243, 243, 243);
+            top: 210px;
+            left: 930px;
+            border-radius: 8px;
+        }
+        #prod3{
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+            border: 5px;
+            border-style: solid;
+            border-color: rgb(243, 243, 243);
+        }
+        #round3{
+            position: absolute;
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            background-color: rgb(192, 230, 151);
+            border: solid;
+            border-color: rgb(243, 243, 243);
+            top: 210px;
+            left: 150px;
+        }
+        #icon2{
+            position: absolute;
+            font-size: 25px;
+            color: rgb(103, 142, 62);
+            top: 9px;
+            left: 9px;
+        }
+        #content38{
+            position: absolute;
+            font-family:sans-serif ;
+            letter-spacing: 3px;
+            color:rgb(0, 0, 31);
+            font-size: 12px;
+            font-weight: bold;
+            top: 260px;
+            left: 140px;
+        }
+        #content39{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 290px;
+            left: 50px;
+            color: rgb(105, 105, 105);
+        }
+        #content40{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 310px;
+            left: 35px;
+            color: rgb(105, 105, 105);
+        }
+        #content41{
+            position: absolute;
+            font-family: sans-serif;
+            font-size: 15px;
+            top: 330px;
+            left: 90px;
+            color: rgb(105, 105, 105);
+        }
+        #button5{
+            position: absolute;
+            height: 35px;
+            width: 130px;
+            background-color: rgb(103, 142, 62);
+            border: none;
+            border-radius: 9px;
+            color: white;
+            font-weight: bold;
+            font-size: 13px;
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 3px;
+            top: 390px;
+            left: 110px;
+        }
+        #button5:hover{
+            background-color: rgb(179, 211, 144);
+            color: rgb(103, 142, 62);
+        }
+        #mid4{
+            position: absolute;
+            height: 500px;
+            width: 1350px;
+            background-color: rgb(243, 243, 243);
+            top: 2670px;
+            left: 0px;
+        }
+        #locicon{
+            position: absolute;
+            color: rgb(103, 142, 62);
+            top: 90px;
+            left: 120px;
+        }
+        #add{
+            position: absolute;
+            font-family: sans-serif;
+            letter-spacing: 3px;
+            color: rgb(103, 142, 62);
+            top: 73px;
+            left: 150px;
+        }
+        #add1{
+            position: absolute;
+            font-family: sans-serif;
+            font-weight: bold;
+            letter-spacing: 3px;
+            color: rgb(0, 0, 31);
+            top: 110px;
+            left: 120px;
+        }
+        #mailicon{
+            position: absolute;
+            color: rgb(103, 142, 62);
+            top: 200px;
+            left: 120px;
+        }
+        #mail{
+            position: absolute;
+            font-family: sans-serif;
+            letter-spacing: 3px;
+            color: rgb(103, 142, 62);
+            top: 184px;
+            left: 150px;
+        }
+        #mail1{
+            position: absolute;
+            font-family: sans-serif;
+            font-weight: bold;
+            letter-spacing: 3px;
+            color: rgb(0, 0, 31);
+            top: 217px;
+            left: 120px;
+        }
+        #phoneicon{
+            position: absolute;
+            color: rgb(103, 142, 62);
+            top: 290px;
+            left: 120px;
+        }
+        #phone{
+            position: absolute;
+            font-family: sans-serif;
+            letter-spacing: 3px;
+            color: rgb(103, 142, 62);
+            top: 275px;
+            left: 150px;
+        }
+        #phone1{
+            position: absolute;
+            font-family: sans-serif;
+            font-weight: bold;
+            letter-spacing: 3px;
+            color: rgb(0, 0, 31);
+            top: 308px;
+            left: 120px;
+        }
+        #contact{
+            position: absolute;
+            height: 400px;
+            width: 580px;
+            background-color: white;
+            top: 40px;
+            left: 650px;
+            border-radius: 8px;
+        }
+        #id{
+            position: absolute;
+            font-family: sans-serif;
+            letter-spacing: 3px;
+            font-size: 35px;
+            color: rgb(0, 0, 31);
+            font-weight: bold;
+            left: 190px;
+        }
+        #name{
+            position: absolute;
+            top: 110px;
+            left: 25px;
+            height: 30px;
+            width: 510px;
+            background-color: rgb(236, 236, 255);
+            border: none;
+            border-radius: 8px;
+            padding-left: 10px;
+            letter-spacing: 3px;
+        }
+        #email{
+            position: absolute;
+            top: 160px;
+            left: 25px;
+            height: 30px;
+            width: 510px;
+            background-color: rgb(236, 236, 255);
+            border: none;
+            border-radius: 8px;
+            padding-left: 10px;
+            letter-spacing: 3px;
+        }
+        #mesg{
+            position: absolute;
+            top: 210px;
+            left: 25px;
+            height: 100px;
+            width: 510px;
+            background-color: rgb(236, 236, 255);
+            border: none;
+            border-radius: 8px;
+            padding-left: 10px;
+            letter-spacing: 3px;
+        }
+        #button6{
+            position: absolute;
+            height: 35px;
+            width: 580px;
+            background-color: rgb(103, 142, 62);
+            border: none;
+            border-bottom-right-radius: 8px;
+            border-bottom-left-radius: 8px;
+            color: white;
+            font-weight: bold;
+            font-size: 13px;
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 3px;
+            top: 365px;
+            left: 0px;
+        }
+        #button6:hover{
+            background-color: rgb(179, 211, 144);
+            color: rgb(103, 142, 62);
+        }
+        #bottom{
+            position: absolute;
+            height: 200px;
+            width: 1350px;
+            background-color: rgb(41, 41, 41);
+            top: 3170px;
+            left: 0px;
+        }
+        .ssicon{
+            font-size: 25px;
+            letter-spacing: 10px;
+            color: white;
+            display: inline;
+        }
+        #facebookicon{
+            position: absolute;
+            top: 80px;
+            left: 580px;
+        }
+        #twittericon{
+            position: absolute;
+            top: 82px;
+            left: 635px;
+        }
+        #instaicon{
+            position: absolute;
+            top: 80px;
+            left: 685px;
+        }
+        #last{
+            position: absolute;
+            color: white;
+            font-family: sans-serif;
+            letter-spacing: 3px;
+            top: 110px;
+            left: 450px;
+        }
+        #last1{
+            position: absolute;
+            color: rgb(103, 142, 62);
+            font-family: sans-serif;
+            letter-spacing: 3px;
+            top: 110px;
+            left: 520px;
+        }
+        #last2{
+            position: absolute;
+            color: white;
+            font-family: sans-serif;
+            letter-spacing: 3px;
+            top: 110px;
+            left: 665px;
+        }
+    </style>
+</head>
+<body>
+    <div id="top">
+        <div class="overlay"></div>
+        <a href="./HTML/teastation1.html"><i class="fa-solid fa-bars" id="menu"></i></a>
+        <p id="content">Over One Hundred Flavors of</p>
+        <p id="content1">SPECIALLY <br></p><p id="content2">CRAFTED TEA</p>
+        <button id="button">EXPLORE</button>
+    </div>
+    <div id="mid">
+        <div id="first">
+            <i class="fa-solid fa-mug-hot" id="cup"></i>
+            <p id="content3">Made In US</p>
+            <p id="content4">Lorem ipsum dolor sit amet, consectetur</p> <br> <p id="content5">adipisicing elit. Perferendis, rerum?</p>
+        </div>
+        <div id="second">
+            <i class="fa-solid fa-champagne-glasses" id="cup1"></i>
+            <p id="content6">Relaxation</p>
+            <p id="content7">Lorem ipsum dolor sit amet, consectetur</p> <br> <p id="content8">adipisicing elit. Perferendis, rerum?</p>
+        </div>
+        <div id="third">
+            <i class="fa-solid fa-bomb" id="cup2"></i>
+            <p id="content9">Energy</p>
+            <p id="content10">Lorem ipsum dolor sit amet, consectetur</p> <br> <p id="content11">adipisicing elit. Perferendis, rerum?</p>
+        </div>
+        <div id="four">
+            <i class="fas fa-mortar-pestle" id="cup3"></i>
+            <p id="content12">Family Recipe</p>
+            <p id="content13">Lorem ipsum dolor sit amet, consectetur</p> <br> <p id="content14">adipisicing elit. Perferendis, rerum?</p>
+        </div>
+    </div>
+    <div id="mid1">
+        <div id="left">
+            <img src="./HTML/Media/about-bcg.jpeg" alt="" id="about" height="330px" width="500px">
+        </div>
+        <div id="right">
+            <p id="content15">About Our</p>
+            <p id="content16">Tea Station</p>
+            <p id="content17">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi <br>repellendus reprehenderit iure, vero nobis dolore!</p>
+            <p id="content18">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi <br>repellendus reprehenderit iure, vero nobis dolore!</p>
+            <button id="button1">LEARN MORE</button>
+        </div>
+    </div>
+    <div id="mid2">
+        <div id="one1">
+            <p id="content19">Check out</p>
+            <p id="content20">Our Products</p>
+            <p id="content21">Lorem ipsum dolor sit amet consectetur adipisicing <br>
+                elit. Quasi quidem, repellat praesentium esse <br>
+                ducimus odit alias nulla laborum doloremque <br>
+                voluptatum, a cum magnam iure accusamus.</p>
+            <button id="button2">INVENTORY</button>
+        </div>
+        <div id="two1">
+            <img src="./HTML/Media/product-1.jpeg" alt="" id="pro1" height="230px" width="230px">
+            <p id="content22">Ginger Peach Tea</p>
+            <p id="content23">$ 6.99</p>
+        </div>
+        <div id="three1">
+            <img src="./HTML/Media/product-2.jpeg" alt="" id="pro2" height="230px" width="230px">
+            <p id="content24">Fruit Sangria</p>
+            <p id="content25">$ 6.99</p>
+        </div>
+        <div id="four1">
+            <img src="./HTML/Media/product-3.jpeg" alt="" id="pro3" height="230px" width="230px">
+            <p id="content26">White Tea</p>
+            <p id="content27">$ 6.99</p>
+        </div>
+    </div>
+    <div id="mid3">
+        <div id="top1">
+            <p id="content28">Explore</p>
+            <p id="content29">Our Services</p>
+        </div>
+        <div id="bottom1">
+            <div id="one2">
+                <img src="./HTML/Media/product-1.jpeg" alt="" id="prod1" height="230px" width="350px">
+                <div id="round1">
+                    <i class="fas fa-mortar-pestle" id="icon"></i>
+                </div>
+                <p id="content30">Custom Recipes</p>
+                <p id="content31">Lorem ipsum dolor sit amet consectetur </p>
+                <p id="content32">adipisicing elit. Ratione labore sed deserunt,</p>
+                <p id="content33"> blanditiis error doloremque.</p>
+                <button id="button3">Read More</button>
+            </div>
+            <div id="two2">
+                <img src="./HTML/Media/product-2.jpeg" alt="" id="prod2" height="230px" width="350px">
+                <div id="round2">
+                    <i class="fa-solid fa-house-chimney" id="icon1"></i>
+                </div>
+                <p id="content34">Home Delivery</p>
+                <p id="content35">Lorem ipsum dolor sit amet consectetur </p> 
+                <p id="content36">adipisicing elit. Ratione labore sed deserunt,</p>
+                <p id="content37"> blanditiis error doloremque.</p>
+                <button id="button4">Read More</button>
+            </div>
+            <div id="three2">
+                <img src="./HTML/Media/product-3.jpeg" alt="" id="prod3" height="230px" width="350px">
+                <div id="round3">
+                    <i class="fa-solid fa-mug-hot" id="icon2"></i>
+                </div>
+                <p id="content38">Tea Aging</p>
+                <p id="content39">Lorem ipsum dolor sit amet consectetur </p>
+                <p id="content40">adipisicing elit. Ratione labore sed deserunt,</p>
+                <p id="content41"> blanditiis error doloremque.</p>
+                <button id="button5">Read More</button>
+            </div>
+        </div>
+    </div>
+    <div id="mid4">
+        <div id="left1">
+            <i class="fa-solid fa-location-arrow" id="locicon"></i>
+            <p id="add">Address</p>
+            <p id="add1">523 N Fairfax Ave <br> Los Angeles, CA 90048</p>
+            <i class="fa-solid fa-envelope" id="mailicon"></i>
+            <p id="mail">Email</p>
+            <p id="mail1">email@email.com</p>
+            <i class="fa-solid fa-phone" id="phoneicon"></i>
+            <p id="phone">Telephone</p>
+            <p id="phone1">+ 123 456 789</p>
+        </div>
+        <div id="right1">
+            <div id="contact">
+                <p id="id">Contact Us</p>
+                <input type="text" placeholder="NAME" id="name">
+                <input type="text" placeholder="EMAIL" id="email">
+                <input type="text" placeholder="MESSAGE" id="mesg">
+                <button id="button6">SUBMIT HERE</button>
+            </div>
+        </div>
+    </div>
+    <div id="bottom">
+        <i class="fa-brands fa-facebook ssicon" id="facebookicon"></i>
+        <i class="fa-brands fa-twitter ssicon" id="twittericon"></i>
+        <i class="fa-brands fa-instagram ssicon" id="instaicon"></i>
+        <p id="last">©2025</p><P id="last1">TEA STATION</P><P id="last2"> ALL RIGHTS RESERVED</p>
+    </div>
+</body>
+</html>
